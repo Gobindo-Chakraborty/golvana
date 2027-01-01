@@ -1,15 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  /* Colors */
+  /* Background Colors */
   --color-primary-bg: #000000;
-
   --color-card-bg: #171717;
-  --color-card-border: #2c2c2c;
 
+  /* Text Colors */
   --color-primary-text: #dddddd;
   --color-secondary-text-1: #747474;
 
+  /* Border Colors */
+  --color-card-border: #2c2c2c;
+
+  /* Common Colors */
   --color-orange-1: #fed91f;
 
   /* Fonts */
@@ -22,10 +25,13 @@
 }
 
 [data-theme="light"] {
+  /* Background Colors */
   --color-primary-bg: #ffffff;
 
+  /* Text Colors */
   --color-primary-text: #000000;
 
+  /* WIP : Work In Progress */
   --color-wip-text: hsl(232, 78%, 21%);
   --color-wip-bg: hsla(218, 35%, 58%, 0.315);
   --color-wip-border: hsl(232, 63%, 37%);
